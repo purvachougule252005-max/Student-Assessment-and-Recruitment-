@@ -1,0 +1,16 @@
+# Eclipse
+.metadata/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Build folders
+bin/
+target/
